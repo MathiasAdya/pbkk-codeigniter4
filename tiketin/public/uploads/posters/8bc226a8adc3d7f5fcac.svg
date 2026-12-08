@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Poppins, Segoe UI, Arial, sans-serif">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C1D95"/><stop offset="1" stop-color="#C084FC"/></linearGradient></defs>
+  <rect width="1280" height="720" fill="url(#g)"/><circle cx="766" cy="599" r="192" fill="#ffffff" opacity="0.15"/><circle cx="1105" cy="334" r="72" fill="#C084FC" opacity="0.19"/><circle cx="807" cy="234" r="140" fill="#ffffff" opacity="0.11"/><circle cx="1131" cy="245" r="166" fill="#C084FC" opacity="0.24"/><circle cx="1035" cy="333" r="72" fill="#ffffff" opacity="0.15"/><circle cx="1231" cy="582" r="40" fill="#C084FC" opacity="0.22"/><circle cx="924" cy="563" r="53" fill="#ffffff" opacity="0.17"/>
+  <rect x="40" y="40" width="1200" height="640" rx="28" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3" stroke-dasharray="14 12"/>
+  <rect x="1000" y="90" width="210" height="46" rx="23" fill="#fff" fill-opacity=".2"/>
+  <text x="1105" y="122" font-size="24" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="3">PENDIDIKAN</text>
+  <text x="70" y="486" font-size="64" font-weight="800" fill="#fff">Bootcamp Laravel &amp;</text><text x="70" y="560" font-size="64" font-weight="800" fill="#fff">CodeIgniter 2 Hari</text>
+  <text x="70" y="625" font-size="30" font-weight="600" fill="#fff">03.01.2027  ·  Coworking Koridor</text>
+  <text x="1210" y="650" font-size="22" fill="#fff" fill-opacity=".8" text-anchor="end" letter-spacing="4">TIKETIN</text>
+</svg>

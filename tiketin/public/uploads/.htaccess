@@ -1,0 +1,6 @@
+# Folder upload tidak boleh menjalankan script (PRD 7.3)
+<FilesMatch "\.(php|phtml|phar|php\d|cgi|pl|py|sh)$">
+    Require all denied
+</FilesMatch>
+Options -ExecCGI -Indexes
+php_flag engine off

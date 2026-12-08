@@ -6,6 +6,8 @@ Source code tugas PBKK-2 (Pengenalan Framework CodeIgniter), CodeIgniter 4.7.6.
 |---|---|---|---|
 | `siakad/` | SIAKAD: mahasiswa, dosen, mata kuliah, KRS, nilai (role admin/dosen/mahasiswa) | 8080 | `ci_siakad` |
 | `toko-online/` | Toko Online: etalase, keranjang, checkout, pesanan (role admin/customer) | 8081 | `ci_toko` |
+| `shopease/` | ShopEase (minggu 12): manajemen kategori & produk, galeri multi-gambar, stok, dashboard (role admin/operator). Lihat `shopease/README.md` | 8082 | `db_shopease12` |
+| `tiketin/` | TIKETIN (minggu 14, sesuai PRD): pemesanan tiket event, pembayaran, e-tiket QR, check-in, laporan PDF/Excel. Lihat `tiketin/README.md` | 8084 | `tiketin` |
 
 Laporan: `laporan.html` / `laporan.pdf` (screenshot di `screenshots/`).
 

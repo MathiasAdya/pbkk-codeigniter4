@@ -1,0 +1,33 @@
+<?php
+
+// Pesan validasi Bahasa Indonesia (app.defaultLocale = id).
+return [
+    'required'              => '{field} wajib diisi.',
+    'valid_email'           => '{field} harus berupa alamat email yang valid.',
+    'is_unique'             => '{field} sudah digunakan.',
+    'is_not_unique'         => '{field} tidak ditemukan.',
+    'min_length'            => '{field} minimal {param} karakter.',
+    'max_length'            => '{field} maksimal {param} karakter.',
+    'exact_length'          => '{field} harus tepat {param} karakter.',
+    'matches'               => '{field} tidak sama dengan {param}.',
+    'numeric'               => '{field} harus berupa angka.',
+    'integer'               => '{field} harus berupa bilangan bulat.',
+    'decimal'               => '{field} harus berupa angka desimal.',
+    'is_natural'            => '{field} harus berupa bilangan bulat ≥ 0.',
+    'is_natural_no_zero'    => '{field} harus berupa bilangan bulat > 0.',
+    'greater_than'          => '{field} harus lebih besar dari {param}.',
+    'greater_than_equal_to' => '{field} minimal {param}.',
+    'less_than'             => '{field} harus lebih kecil dari {param}.',
+    'less_than_equal_to'    => '{field} maksimal {param}.',
+    'in_list'               => '{field} harus salah satu dari: {param}.',
+    'valid_date'            => '{field} harus berupa tanggal yang valid.',
+    'regex_match'           => 'Format {field} tidak valid.',
+    'alpha_numeric_space'   => '{field} hanya boleh berisi huruf, angka, dan spasi.',
+    'uploaded'              => '{field} wajib diunggah.',
+    'max_size'              => 'Ukuran {field} terlalu besar (maks. {param} KB).',
+    'is_image'              => '{field} harus berupa gambar.',
+    'mime_in'               => 'Tipe file {field} tidak diizinkan.',
+    'ext_in'                => 'Ekstensi file {field} tidak diizinkan.',
+    'max_dims'              => 'Dimensi {field} terlalu besar.',
+    'permit_empty'          => '',
+];
